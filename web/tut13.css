@@ -1,0 +1,17 @@
+/* # is for id */
+.bgblack{
+   background-color: black;
+}
+#red{
+    color: yellow;
+    background-color: pink;
+}
+ /* . is for class */
+p{
+    color: red;
+    background-color: skyblue;
+    
+}
+footer,span{
+    background-color: pink;
+}

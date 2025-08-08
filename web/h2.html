@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <h1>this is HTML form </h1>
+    <form action="backend.php">
+        <div> name: <input type="text">
+        </div>
+        <br>
+        <div> roll: <input type="text">
+        </div>
+        <br>
+        <div> address: <input type="text">
+        </div>
+        <br>
+        <div> email: <input type="email">
+        </div>
+        <br>
+
+        <div> <label for="eligable">eligable</label>
+            <input type="checkbox" id="eligable">
+        </div>
+        <br>
+        <div> gender: male <input type="radio" name="mygender"> female <input type="radio" name="mygender">
+        </div>
+        <br>
+        <div>
+            date : <input type="date" name="mydate">
+        </div>
+
+        <br>
+        <div>
+            write about me :
+            <textarea name="text" cols="30" rows="10"></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="car">car</label>
+            <select name="myCar" id="car">
+                <option value="ind">Indica</option>
+                <option value="swf" selected>swift</option>
+            </select>
+        </div>
+        <br>
+
+        <input type="submit" value="mysubmit">
+        <input type="reset" value="reset">
+
+    </form>
+
+</body>
+
+</html>

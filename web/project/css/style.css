@@ -1,0 +1,115 @@
+body {
+    color: white;
+    margin: 0px;
+    padding: 0px;
+    background: url('h.jpg');
+}
+
+.left {
+    position: absolute;
+    left: 34px;
+    top: 20px;
+    display: inline-block;
+    /* border: 2px solid red; */
+}
+
+.left img {
+    width: 95px;
+}
+
+.left div {
+    text-align: center;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.mid {
+    display: block;
+    width: 45%;
+    margin: 29px auto;
+    /* border: 2px solid green; */
+}
+
+.right {
+    position: absolute;
+    right: 34px;
+    top: 30px;
+    display: inline-block;
+    /* border: 2px solid yellow; */
+
+}
+
+.navbar {
+    display: inline-block;
+}
+
+.navbar li {
+    display: inline-block;
+    font-size: 25px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    padding: 34px 23px;
+
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    color: gray;
+    text-decoration: underline;
+
+}
+
+.btn {
+    margin: 0px 9px;
+    color: white;
+    /* border: 4px solid gray; */
+    border-radius: 10px;
+    background-color: #070707;
+    padding: 4px 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: gray
+}
+
+.container {
+    /* border: 2px solid gold; */
+    margin: 76px 128px;
+    width: 22%;
+    border-radius: 19px;
+    padding: 13px 42px;
+    color: white;
+}
+
+
+.container h1 {
+    text-align: center;
+}
+
+.form-group {
+    text-align: center;
+    display: block;
+    width: 90%;
+    padding: 1px;
+    margin: 7px auto;
+    border-radius: 10px;
+}
+
+.form-group input {
+    text-align: center;
+    width: 99%;
+    padding: 0px;
+    margin: auto;
+    color: black;
+}
+
+.container button {
+    display: block;
+    width: 90%;
+    margin: 13px auto;
+}
